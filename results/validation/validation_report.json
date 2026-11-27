@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "PASS": 21,
+    "WARN": 3,
+    "FAIL": 1
+  },
+  "checks": [
+    {
+      "name": "ward_file",
+      "status": "FAIL",
+      "detail": "/home/claude/Trichy-Urban-Heat-Stress-Prediction/data/raw/boundaries/trichy_wards.geojson not found (see data/README.md)"
+    },
+    {
+      "name": "lst_exists",
+      "status": "PASS",
+      "detail": "Trichy_LST_HeatStress.tif: 56x46 px, float64"
+    },
+    {
+      "name": "lst_crs",
+      "status": "PASS",
+      "detail": "CRS EPSG:4326"
+    },
+    {
+      "name": "lst_nodata_defined",
+      "status": "WARN",
+      "detail": "no nodata value defined and no masked pixels"
+    },
+    {
+      "name": "lst_valid_fraction",
+      "status": "PASS",
+      "detail": "100.0% valid pixels"
+    },
+    {
+      "name": "lst_value_range",
+      "status": "PASS",
+      "detail": "[33.78, 41.97] within [15.0, 65.0]"
+    },
+    {
+      "name": "lst_not_constant",
+      "status": "PASS",
+      "detail": "std 1.737"
+    },
+    {
+      "name": "ndvi_exists",
+      "status": "PASS",
+      "detail": "Trichy_NDVI.tif: 56x46 px, float64"
+    },
+    {
+      "name": "ndvi_crs",
+      "status": "PASS",
+      "detail": "CRS EPSG:4326"
+    },
+    {
+      "name": "ndvi_nodata_defined",
+      "status": "WARN",
+      "detail": "no nodata value defined and no masked pixels"
+    },
+    {
+      "name": "ndvi_valid_fraction",
+      "status": "PASS",
+      "detail": "100.0% valid pixels"
+    },
+    {
+      "name": "ndvi_value_range",
+      "status": "PASS",
+      "detail": "[0.1928, 0.6449] within [-0.2, 1.0]"
+    },
+    {
+      "name": "ndvi_not_constant",
+      "status": "PASS",
+      "detail": "std 0.07256"
+    },
+    {
+      "name": "rain_exists",
+      "status": "PASS",
+      "detail": "Trichy_Rainfall.tif: 12x10 px, float64"
+    },
+    {
+      "name": "rain_crs",
+      "status": "PASS",
+      "detail": "CRS EPSG:4326"
+    },
+    {
+      "name": "rain_nodata_defined",
+      "status": "PASS",
+      "detail": "nodata=None"
+    },
+    {
+      "name": "rain_valid_fraction",
+      "status": "WARN",
+      "detail": "only 90.0% valid pixels"
+    },
+    {
+      "name": "rain_value_range",
+      "status": "PASS",
+      "detail": "[239.7, 485.6] within [0.0, 3000.0]"
+    },
+    {
+      "name": "rain_not_constant",
+      "status": "PASS",
+      "detail": "std 61.02"
+    },
+    {
+      "name": "pop_exists",
+      "status": "PASS",
+      "detail": "Trichy_Population.tif: 557x446 px, float32"
+    },
+    {
+      "name": "pop_crs",
+      "status": "PASS",
+      "detail": "CRS EPSG:4326"
+    },
+    {
+      "name": "pop_nodata_defined",
+      "status": "PASS",
+      "detail": "nodata=None"
+    },
+    {
+      "name": "pop_valid_fraction",
+      "status": "PASS",
+      "detail": "98.1% valid pixels"
+    },
+    {
+      "name": "pop_value_range",
+      "status": "PASS",
+      "detail": "[1.213, 380.4] within [0.0, 5000.0]"
+    },
+    {
+      "name": "pop_not_constant",
+      "status": "PASS",
+      "detail": "std 22.11"
+    }
+  ]
+}
