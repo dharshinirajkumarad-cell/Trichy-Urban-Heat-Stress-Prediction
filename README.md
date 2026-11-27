@@ -3,7 +3,7 @@
 Ward-wise urban heat-stress assessment and 7-day forecasting for the 65 wards of Tiruchirappalli (Tamil Nadu, India)
 using LST, NDVI, rainfall and population density.
 
-> **Status:** code complete and tested on *synthetic fixtures*. Real results require the ward boundary file and the Earth
+> **Status:** Start with initial prototype and tested on *synthetic fixtures*. Real results require the ward boundary file and the Earth
 > Engine daily exports (see `data/README.md`). No real model metrics or forecasts are published in this repo yet.
 
 ## Quick start
